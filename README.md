@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi 👋 I'm Vishwaranjan
 
-<!--
-**Vishwaranjan11/Vishwaranjan11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MCA Student  
+🔐 Cyber Security Enthusiast  
+💻 Learning Ethical Hacking & Web Security  
 
-Here are some ideas to get you started:
+## 🛠 Skills
+- Python
+- Kali Linux
+- Nmap & Basic Security Tools
+- HTML, CSS, Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📚 Currently Exploring
+- OWASP Top 10
+- Vulnerability Assessment
+- Secure Coding
+
+⚡ Building skills to become a Security Professional.
